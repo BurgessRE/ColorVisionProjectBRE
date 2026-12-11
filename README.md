@@ -3,6 +3,7 @@
 ## Description
 
 **version 3.0**
+
 The program has been updated to use a class to describe characteristics of every color individually. This assist in flexible color pallet sizes. Due to the added flexibility using a vector of objects grants only one file is now inputted containing all colors within it. 
 
 
@@ -34,8 +35,8 @@ Here is an example of the program running:
 ```
 Hello, please specify the color blindness sensitivity percentage setting.
 For more information enter 2
-2 
-This setting sets a percentage threshhold for Red, Green, and Blue that will flag a poor visibility warning.
+2
+This setting sets a percentage threshold for Red, Green, and Blue that will flag a poor visibility warning.
 Please enter a percent as a decimal, we recommend a minimum of 0.07.
 .07
 Color sensitivity set to 7%
@@ -43,17 +44,41 @@ What color blindness type are we testing for?
  1 - Red-Green or Green-Red
  2 - Blue-Yellow
 1
-Now we'll read the colors from files, are the colors in your files written in sRGB or Hex?
-1 - sRGB
-2 - Hex
-1
-Please confirm that each file contains one color written as RRR GGG BBB before selection
-Input the file name for your first color
-lightgray_rgb.txt
-Input the file name for your second color
-darkgray_rgb.txt
-Color one's vector is: 165 165 165 
-Color two's vector is: 25 25 25 
-Inorder to test compatability for Red-Green color-blindness we will only examine the Blue Axis:
-Compatible
+Now we'll read the colors from a file, a mix of RGB and hex is allowed.
+Please ensure all colors are on their own line, RGB is in the RRR GGG BBB format, and hex is in the format of #abcdef or abcdef.
+Input the file name for your color list
+medium.txt
+4 unique colors read
+1 duplicate colors filtered out.
+In order to test compatibility for Red-Green color-blindness we will only examine the Blue Axis:
+Not Compatible: FF0000 and 00FF00
+Not Compatible: FF0000 and FFFF00
+Not Compatible: 00FF00 and FFFF00
+Color RGB: 255 0 0
+ |-> Hex: FF0000
+ |-> Incompatibilities: 2
+Color RGB: 0 255 0
+ |-> Hex: 00FF00
+ |-> Incompatibilities: 2
+Color RGB: 0 0 255
+ |-> Hex: 0000FF
+ |-> Incompatibilities: 0
+Color RGB: 255 255 0
+ |-> Hex: FFFF00
+ |-> Incompatibilities: 2
+Most incompatible color: 
+Color RGB: 255 0 0
+ |-> Hex: FF0000
+ |-> Incompatibilities: 2
+Rerunning the check without it: 
+Not Compatible: 00FF00 and FFFF00
+Color RGB: 0 255 0
+ |-> Hex: 00FF00
+ |-> Incompatibilities: 1
+Color RGB: 0 0 255
+ |-> Hex: 0000FF
+ |-> Incompatibilities: 0
+Color RGB: 255 255 0
+ |-> Hex: FFFF00
+ |-> Incompatibilities: 1
 ```
