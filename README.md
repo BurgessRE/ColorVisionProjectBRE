@@ -2,6 +2,10 @@
 
 ## Description
 
+**version 3.0**
+The program has been updated to use a class to describe characteristics of every color individually. This assist in flexible color pallet sizes. Due to the added flexibility using a vector of objects grants only one file is now inputted containing all colors within it. 
+
+
 **version 2.0**
 
 The program has been updated to utilize functions rather than nested if and switch statements. This will help future scalability of the program. Additionally the program has been moved towards using files as inputs rather than user command line cin statements.
