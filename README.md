@@ -1,6 +1,10 @@
 # Color Conversion and Color-Blindness Compatibility Check
 
-## Description
+## Getting Started
+
+**version 2.0**
+
+The program has been updated to utilize functions rather than nested if and switch statements. This will help future scalability of the program. Additionally the program has been moved towards using files as inputs rather than user command line cin statements.
 
 **version 3.0**
 
@@ -8,15 +12,9 @@ The program has been updated to use a class to describe characteristics of every
 
 The program displays initial results and reruns with the most incompatible color removed. This is done to provide users an idea of if it was a singular color in their color space causing issues.
 
+## Description
 
-**version 2.0**
-
-The program has been updated to utilize functions rather than nested if and switch statements. This will help future scalability of the program. Additionally the program has been moved towards using files as inputs rather than user command line cin statements.
-
-
-**version 1.0**
-
-The program takes hex or rgb values and calculates colorblind distinguishable between two colors for red-green, green-red, and blue-yellow sever colorblindness.
+The program takes hex or rgb values and calculates colorblind compatibility between colors for red-green, green-red, and blue-yellow sever colorblindness.
 
 
 ## Developer
