@@ -4,7 +4,9 @@
 
 **version 3.0**
 
-The program has been updated to use a class to describe characteristics of every color individually. This assist in flexible color pallet sizes. Due to the added flexibility using a vector of objects grants only one file is now inputted containing all colors within it. 
+The program has been updated to use a class to describe characteristics of every color individually. This assists in flexible color palette sizes. Due to the added flexibility using a vector of objects grants only one file is now inputted containing all colors within it. The file input accepts both 6-digit Hex and sRGB in the same document. Some minor input verification is present but users should still make sure their files match the format of the provided examples.
+
+The program displays initial results and reruns with the most incompatible color removed. This is done to provide users an idea of if it was a singular color in their color space causing issues.
 
 
 **version 2.0**
